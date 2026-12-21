@@ -8,7 +8,7 @@
 
 // ===== Wi-Fi 設定 =====
 char ssid[] = "lee536(2.4G)";
-char password[] = "angel536";
+char password[] = "輸入私人密碼";
 
 // ===== MQTT 設定 =====
 const char* mqtt_server = "192.168.2.83";
