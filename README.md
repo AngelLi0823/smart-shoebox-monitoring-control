@@ -29,7 +29,7 @@ flowchart LR
 | AMB82-MINI | 核心控制器 | — |
 | DHT22 | 溫濕度感測 | DATA：8 |
 | IR LM393 | 物體偵測，LOW 有效 | OUT：9 |
-| SSD1306 OLED | 128 × 64，I2C，0x3C | SDA：12、SCL：13（原專案配置） |
+| SSD1306 OLED | 128 × 64，I2C，0x3C | SDA：12、SCL：13 |
 | Relay | 高電位觸發控制電路 | IN：4 |
 | DC 5V 風扇 | 排風 | 透過 Relay COM、NO 控制 |
 | USB 5V 電源 | 開發板供電 | USB |
